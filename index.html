@@ -1,0 +1,975 @@
+
+
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+
+<html>
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+
+        body{
+            color: #c3c3c3;
+            overflow-x:hidden ;
+        }
+
+
+        .layer{
+            background-image: url("assets/layer.svg");
+        }
+
+
+        #mynavbar{
+            z-index: 1;
+            position: fixed;
+        }
+        #space{
+            height: 580px;
+        }
+        #space img{
+
+            margin-top: 30px;
+        }
+        #section{
+            background-image: url("assets/mainBack.jpg");
+            background-repeat: no-repeat;
+            background-size: 100% 99%;
+        }
+
+    </style>
+    <link rel="stylesheet" href="path/to/font-awesome/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,500;0,600;0,800;1,700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <link rel="stylesheet"
+          href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/fullpage.js/dist/fullpage.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title></title>
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark" id="mynavbar">
+    <div class="container-fluid">
+        <img src="assets/logo.png" width="80" onerror="this.style.display='none'">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav me-auto" style="margin-left: 63.5vw">
+                <li class="nav-item">
+                    <a class="nav-link" href="#section" style="color: #88B0D7;font-size: x-large">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#section2" style="font-size: x-large">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#section3" style="font-size: x-large">Coding</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#section4" style="font-size: x-large">Design</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#section5" style="font-size: x-large">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div id="fullpage">
+    <div class="section"  style="text-align: center" id="section">
+        <div id="space">
+            <div>
+                <h6 class="sec1Text1" style="color: white">Welcome to my Porfolio Website</h6>
+                <img src="assets/logo2.png" width="400" id="logo1" >
+            </div>
+            <img src="assets/logo1.png" width="100" id="logo2"style="transform: translateY(-260px)" >
+            <i  class="fa-solid fa-chevron-down" style="color: white;transform: translateX(-20px);scale: 2.5" id="down"></i>
+
+        </div>
+
+
+
+    </div>
+    <div class="section" id="section2">
+        <div class="about-wrapper">
+            <div id="about">
+                <div class="container">
+                    <div class="row align-items-center g-0">
+                        <div class="col-sm-5 text-center">
+                            <img src="assets/pfp.png" style="width: 20vw; min-width: 180px;" class="profilePic">
+                        </div>
+                        <div class="col-sm-7">
+
+                            <h1 id="aboutDes" class="sec2Text1" style="color: white;font-weight: bold;font-family: Georgia">About Me</h1>
+
+                            <p class="aboutDes">Hello, I'm Wei Siang, a Digital Design &amp; Development student at Republic Polytechnic. My skillset spans front-end to back-end — responsive websites, APIs, database integration, and more. Beyond my diploma projects, I actively study IT topics in my free time. These experiences align with Software Engineering and Data Science, and I'm eager to deepen my knowledge and contribute to meaningful projects.</p>
+
+                            <div class="tab-titles" >
+                                <p class="tab-links active-link" onclick="opentab('skill1','skills')" id="skill1">Skills</p>
+                                <p class="tab-links" onclick="opentab('experience1','experience')" id="experience1">Experience</p>
+                                <p class="tab-links" onclick="opentab('education1','education')" id="education1">Education</p>
+                            </div>
+                            <div class="tab-contents active-tab" id="skills">
+                                <!-- Row 1: Skills 1-3 -->
+                                <div class="row mb-2">
+                                    <div class="col-3">
+                                        <div class="skill-card">
+                                            <div class="skill-category">Software Testing</div>
+                                            <div class="skill-logos">
+                                                <img src="https://cdn.simpleicons.org/jira/0052CC" alt="Jira" title="Jira" height="30">
+                                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Microsoft_Office_Excel_%282025%E2%80%93present%29.svg/1280px-Microsoft_Office_Excel_%282025%E2%80%93present%29.svg.png?_=20251114200801" alt="Excel" title="Excel" height="30">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-3 offset-1">
+                                        <div class="skill-card">
+                                            <div class="skill-category">UI/UX and prototyping</div>
+                                            <div class="skill-logos">
+                                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1280px-Adobe_XD_CC_icon.svg.png?_=20210729021535" alt="Adobe XD" title="Adobe XD" height="30">
+                                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsIoMpcqmBoeL-jFmAKoB3AfXNHU5K1KporhfkZvHwtQ&s=10" alt="Photoshop" title="Photoshop" height="30">
+                                                <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/figma-icon.png" alt="Figma" title="Figma" height="30">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-4 offset-1">
+                                        <div class="skill-card">
+                                            <div class="skill-category">Web Development</div>
+                                            <div class="skill-logos">
+                                                <img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" title="HTML" height="30">
+                                                <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/css-icon.png" alt="CSS" title="CSS" height="30">
+                                                <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" title="JavaScript" height="30">
+                                                <img src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="Bootstrap" title="Bootstrap" height="30">
+                                                <img src="https://cdn.simpleicons.org/jquery/0769AD" alt="jQuery" title="jQuery" height="30">
+                                                <img src="https://cdn.simpleicons.org/php/777BB4" alt="PHP" title="PHP" height="30">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Row 2: Skills 4-5 -->
+                                <div class="row">
+                                    <div class="col-3">
+                                        <div class="skill-card">
+                                            <div class="skill-category">Machine Learning</div>
+                                            <div class="skill-logos">
+                                                <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" title="Python" height="30">
+                                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQwB1kNEMfidw53EWjaFSWxhnifObM7XOwi83_6ogJug&s=10" alt="pandas" title="pandas" height="30">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-3 offset-1">
+                                        <div class="skill-card">
+                                            <div class="skill-category">Mobile Development</div>
+                                            <div class="skill-logos">
+                                                <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" alt="Android Studio" title="Android Studio" height="30">
+                                                <img src="https://www.vectorlogo.zone/logos/java/java-icon.svg" alt="Java" title="Java" height="30">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-3 offset-1">
+                                        <div class="skill-card">
+                                            <div class="skill-category">Agentic AI</div>
+                                            <div class="skill-logos">
+                                                <img src="data:image/png;base64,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" alt="Hermes agent" title="Hermes Agent" height="30">
+                                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTessQ2z682XM8_rQNypENuGMF9MNzYBvA4uo-oS1IDEg&s" alt="Composio" title="Composio" height="30">
+                                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/2023_Obsidian_logo.svg/1280px-2023_Obsidian_logo.svg.png?_=20230604143825" alt="Obsiddian" title="Obsiddian" height="30">
+                                                <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-avatar/avatars/lmstudio.webp" alt="LM studio" title="LM studio" height="30">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="tab-contents" id="experience">
+                                <ul>
+                                    <li><span>Skyline Catering(Tanyu Westgate)</span>
+                                        <br>
+                                        Service crew part time - 3 years<br>
+                                        Efficient communication, High stress tolerance
+                                    </li>
+                                    <li><span>Bang& Olufsen</span>
+                                        <br>
+                                        Software tester - 6.5 months<br>
+                                        Create test cases, conduct funtional testing and manage test documentation
+
+                                    </li>
+
+                                    <li><span>SCDF </span>
+                                        <br>
+                                        Ambulance EMT medic  -1 year and 8months<br>
+                                        provide medical assistance to the patient who seeking for medical attentions<br>
+                                        BCLS skills acquired
+                                    </li>
+                                    
+
+                                </ul>
+                            </div>
+
+                            <div class="tab-contents" id="education">
+                                <ul>
+                                   
+                                    <li><span>Republic Polytechnic</span>
+                                        <br>
+                                        Digital Design and Development: 3.2 cgpa
+                                    </li>
+                                     <li><span>Secondary</span>
+                                        <br>
+                                        Math:1 Science:2 Principle of Account:4 Chinese:5 English:6
+                                    </li>
+
+                                </ul>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+    <div class="section" id="section3">
+        <!-- ============================================================
+             STREAMING DASHBOARD PORTFOLIO
+             Hero Billboard + Horizontal Scroll Carousel
+             ============================================================ -->
+
+        <!-- ===== Hero Billboard (~66vh) — updates on card hover ===== -->
+        <div class="portfolio-hero">
+            <div class="hero-content">
+                <!-- Left: Text -->
+                <div class="hero-text" id="heroText">
+                    <span class="hero-badge"><i class="fas fa-star"></i> <span id="heroBadgeLabel">Featured Project</span></span>
+                    <h1 class="hero-title" id="heroTitle">Movie Review Website</h1>
+                    <div class="hero-tags" id="heroTags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>PHP</span>
+                        <span>SQL</span>
+                        <span>Bootstrap</span>
+                    </div>
+                    <p class="hero-desc" id="heroDesc">
+                        A full-featured movie review platform where users can log in,
+                        browse movies, read reviews and share their own opinions.
+                        Built with PHP &amp; SQL for robust backend data management
+                        and a clean Bootstrap frontend.
+                    </p>
+                    <a href="potfolio_laptop.html?value=0" class="hero-cta" id="heroCta">
+                        <i class="fas fa-play"></i> View Project
+                    </a>
+                </div>
+
+                <!-- Right: Large preview image -->
+                <div class="hero-preview" id="heroPreview">
+                    <img src="assets/technical/movie_Review/Main.png"
+                         alt="Movie Review Website preview"
+                         id="heroPreviewImg" onerror="this.style.background='#1a1a1c'; this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%231a1a1c%22 width=%22100%22 height=%22100%22/></svg>';">
+                    <div class="hero-preview-fade"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== Horizontal Scroll Carousel (~34vh) ===== -->
+        <div class="portfolio-carousel">
+            <div class="carousel-header">
+                <h3><i class="fas fa-code"></i> More Projects</h3>
+                <div class="carousel-controls">
+                    <button class="scroll-arrow left" id="scrollLeft" aria-label="Scroll left">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="scroll-arrow right" id="scrollRight" aria-label="Scroll right">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="carousel-viewport">
+                            <div class="carousel-track" id="projectTrack">
+                                <!-- Cards are injected dynamically by JS below -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scroll-down hint -->
+                    <div class="section-scroll-hint" id="scrollHint3">
+                        <span class="hint-text">Scroll for more</span>
+                        <div class="hint-chevrons">
+                            <i class="fas fa-chevron-down"></i>
+                            <i class="fas fa-chevron-down"></i>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <script>
+                    (function(){
+                        var h = document.getElementById('scrollHint3');
+                        if (!h) return;
+                        setTimeout(function(){ h.classList.add('fade-out'); }, 5000);
+                        var hide = function(){ if(h && h.parentNode) h.classList.add('fade-out'); };
+                        window.addEventListener('scroll', hide, { once: true });
+                        document.addEventListener('click', hide, { once: true });
+                        document.addEventListener('touchstart', hide, { once: true });
+                    })();
+                    </script>
+                </div>
+
+
+
+    <!-- ============================================================
+         DESIGN PORTFOLIO SECTION
+         ============================================================ -->
+    <div class="section" id="section4">
+        <!-- Design Hero -->
+        <div class="des-hero">
+            <div class="des-hero-content">
+                <div class="des-hero-text">
+                    <span class="des-hero-badge"><i class="fas fa-palette"></i> <span id="desHeroBadgeLabel">E-commerce Website</span></span>
+                    <h1 class="des-hero-title" id="desHeroTitle">E-commerce Website</h1>
+                    <div class="des-hero-tags" id="desHeroTags">
+                        <span>Adobe XD</span>
+                        <span>Photoshop</span>
+                        <span>UI/UX</span>
+                    </div>
+                    <p class="des-hero-desc" id="desHeroDesc">
+                        A full UI/UX design for an online storefront &mdash; modern aesthetic,
+                        cohesive color scheme, and fitness-oriented visuals.
+                        Structured layout with breadcrumb navigation and intuitive browsing.
+                    </p>
+                    <a href="potfolio_laptop.html?value=3" class="des-hero-cta" id="desHeroCta">
+                        <i class="fas fa-eye"></i> View Design
+                    </a>
+                </div>
+                <div class="des-hero-preview" id="desHeroPreview">
+                    <img id="desHeroImg" src="assets/design/e-commerce/Main.png"
+                         alt="E-commerce Website"
+                         onerror="this.style.display='none';document.getElementById('desHeroFallback').style.display='flex';">
+                    <div class="des-placeholder" id="desHeroFallback" style="display:none;">
+                        <i class="fas fa-paint-brush"></i>
+                        <span>E-commerce UI/UX</span>
+                    </div>
+                    <div class="hero-preview-fade"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Design Carousel -->
+        <div class="des-carousel">
+            <div class="des-carousel-header">
+                <h3><i class="fas fa-palette"></i> More Designs</h3>
+                <div class="carousel-controls">
+                    <button class="des-scroll-arrow left" id="desScrollLeft" aria-label="Scroll left">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="des-scroll-arrow right" id="desScrollRight" aria-label="Scroll right">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="des-carousel-viewport">
+                <div class="des-carousel-track" id="desProjectTrack"></div>
+            </div>
+        </div>
+
+        <!-- Scroll-down hint -->
+        <div class="section-scroll-hint" id="scrollHint4">
+            <span class="hint-text">Scroll for more</span>
+            <div class="hint-chevrons">
+                <i class="fas fa-chevron-down"></i>
+                <i class="fas fa-chevron-down"></i>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+        <script>
+        (function(){
+            var h = document.getElementById('scrollHint4');
+            if (!h) return;
+            setTimeout(function(){ h.classList.add('fade-out'); }, 5000);
+            var hide = function(){ if(h && h.parentNode) h.classList.add('fade-out'); };
+            window.addEventListener('scroll', hide, { once: true });
+            document.addEventListener('click', hide, { once: true });
+            document.addEventListener('touchstart', hide, { once: true });
+        })();
+        </script>
+    </div>
+
+
+
+    <div class="section" id="section5">
+        <div  style="height: 580px">
+            <div class="contact" id="contact">
+                <div class="container">
+                    <div class="row">
+                        <div class="contact-left fade">
+                            <h1 style="font-family: Georgia;font-weight: bold">Let's Contact</h1>
+                            <p style="font-weight: bold"><i class="fa-solid fa-envelope"></i>kangweisiang0@gmail.com</p>
+                            <p style="font-weight: bold"><i class="fa-solid fa-phone"></i>93702698</p>
+                            <div class="social-icons">
+                                <a href=" "><i class="fa-brands fa-linkedin"></i></a>
+                                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                            <div class="button"   ><a href="assets/resume.pdf" download="resume.pdf" style="text-decoration: none">Download Resume</a></div>
+                        </div>
+
+                        <div   class="contact-right fade">
+                            <form>
+                                <input type="text" name="Name" placeholder="Name">
+                                <input type="email" name="Email" placeholder="Email">
+                                <textarea name="Message" rows="6" placeholder="Your Message" style="height: 170px"></textarea>
+                                <a style="text-decoration: none;color: white" href="mailto:kangweisiang0@gmail.com" class="formBtn">Submit</a>
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+                <br><br>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://unpkg.com/fullpage.js/dist/fullpage.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+<script>
+    var tablinks =document.getElementsByClassName("tab-links");
+    var tabcontents =document.getElementsByClassName("tab-contents");
+
+
+
+
+
+
+
+    function opentab( tablink,tabname){
+        for (var i = 0; i < tablinks.length; i++) {
+            tablinks[i].classList.remove("active-link");
+        }
+        for (var i = 0; i < tabcontents.length; i++) {
+            tabcontents[i].classList.remove("active-tab");
+        }
+        document.getElementById(tablink).classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+
+    anime({
+        targets:".button",
+        background: [
+            'linear-gradient(45deg, #FF0000, #FF7300, #FFFB00, #48FF00, #00FFD5, #002BFF, #FF00C8, #FF0000)',
+            'linear-gradient(45deg, #FF0000, #FF7300, #FFFB00, #48FF00, #00FFD5, #002BFF, #FF00C8, #FF0000) 600%'
+        ],
+        easing: 'linear',
+        duration: 20000,
+        loop: true
+    });
+    var sections=anime({
+
+        targets: '.sec1Text1',
+        scale:2.2,
+        duration: 2000
+    });
+    anime({
+        targets: "#logo1",
+        rotate: '360deg',
+        loop: true,
+        easing: 'linear',
+        duration: 6000
+    });
+    anime({
+        targets: "#logo2",
+        scale: [
+
+            { value:2.5 },
+            { value: 1 ,delay:0},
+        ],
+        duration: 6000,
+        easing: 'easeInOutQuad',
+        loop: true
+    });
+    anime({
+        targets: "#down",
+        translateY: [
+
+            { value:20 },
+            { value:0 ,delay:0},
+        ],
+        duration: 4000,
+        easing: 'easeInOutQuad',
+        loop: true
+    });
+    var fade1=anime({
+        targets: '.fade',
+        opacity: 1, // Fade in to full opacity
+        duration: 2000, // Duration of the animation in milliseconds
+        easing: 'easeInOutQuad' // Easing function for smoothness
+    });
+
+    // section 2
+    const  aboutParagraph=document.getElementsByClassName("aboutDes");
+    const  about =document.getElementById("aboutDes");
+    var  aboutMe1=anime({
+
+        targets: aboutParagraph,
+        opacity: [0, 1],
+        duration: 4000,
+        easing: 'easeInOutQuad'
+
+    });
+    var  aboutMe1=anime({
+
+        targets: about,
+        opacity: [0, 1],
+        duration: 4000,
+        easing: 'easeInOutQuad'
+
+    });
+    var profilePic=anime({
+
+        targets: '.profilePic',
+        translateY: [
+
+            { value:30 },
+            { value:0 ,delay:0},
+        ],
+        duration: 4000,
+        easing: 'easeInOutQuad',
+        loop: true
+    });
+
+    $(document).ready(function () {
+
+
+
+        $('#fullpage').fullpage({ //initialize
+
+            //set options
+            anchors: ['section', 'section2', 'section3', 'section4', 'section5'],
+            responsiveHeight: 700,
+            sectionsColor: ['#1f1f21', '#1f1f21', '#141414','#16161a','#1f1f21'],
+            afterLoad: function (origin, destination, direction) {
+                if (destination.index == 1) {
+                    aboutMe1.play();
+                }
+                else  if (destination.index == 2){
+                    sections.play();
+                    fade1.play();
+                }
+                else  if (destination.index == 3){
+                    sections.play();
+                    fade1.play();
+                }
+                else  if (destination.index == 4){
+                    sections.play();
+                }
+            }
+        });
+    });
+</script>
+
+<!-- Section 3 - Carousel Script with Dynamic Hero -->
+<script>
+    (function() {
+        // ---- Project data for carousel cards + hero hover ----
+        var projects = [
+            {
+                title: 'Shopping App',
+                folder: 'shopping_app',
+                image: 'main.png',
+                tags: ['PHP', 'MySQL', 'HTML', 'CSS'],
+                link: 'potfolio_laptop.html?value=5',
+                screenshots: 6,
+                desc: 'A full-featured e-commerce application with user authentication, product catalog, cart management, and order processing — built with PHP & MySQL.'
+            },
+            {
+                title: 'Ward Management System',
+                folder: 'Ward',
+                image: 'Main.png',
+                tags: ['Java'],
+                link: 'potfolio_laptop.html?value=1',
+                screenshots: 6,
+                desc: 'A comprehensive hospital ward administration tool for managing patient records, bed allocation, admissions, discharges, and monthly revenue tracking.'
+            },
+            {
+                title: 'SOI Learning Portal',
+                folder: 'SOI CLub',
+                image: 'Main.png',
+                tags: ['HTML', 'CSS', 'Bootstrap'],
+                link: 'potfolio_laptop.html?value=2',
+                screenshots: 4,
+                desc: 'A responsive learning platform offering IT courses with search, bookmarking, and a featured course carousel — designed with Bootstrap for all devices.'
+            },
+            {
+                title: 'Weather Mobile App',
+                folder: 'Weather',
+                image: 'Main.png',
+                tags: ['Flutter', 'Dart'],
+                link: 'portfolio_mobile.html?value=0',
+                screenshots: 1,
+                desc: 'A real-time weather forecast app built with Flutter & Dart. Displays temperature, humidity, wind speed, and 3-hourly forecasts for effortless planning.'
+            }
+        ];
+
+        // ---- Default hero data (Movie Review — featured) ----
+        var defaultHero = {
+            badge: 'Featured Project',
+            title: 'Movie Review Website',
+            tags: ['HTML', 'CSS', 'PHP', 'SQL', 'Bootstrap'],
+            desc: 'A full-featured movie review platform where users can log in, browse movies, read reviews and share their own opinions. Built with PHP & SQL for robust backend data management and a clean Bootstrap frontend.',
+            link: 'potfolio_laptop.html?value=0',
+            img: 'assets/technical/movie_Review/Main.png',
+            screenshots: 13,
+            alt: 'Movie Review Website preview'
+        };
+
+        // ---- Cache hero DOM elements ----
+        var heroTitle    = document.getElementById('heroTitle');
+        var heroTags     = document.getElementById('heroTags');
+        var heroDesc     = document.getElementById('heroDesc');
+        var heroCta      = document.getElementById('heroCta');
+        var heroBadge    = document.getElementById('heroBadgeLabel');
+        var heroImg      = document.getElementById('heroPreviewImg');
+        var heroText     = document.getElementById('heroText');
+
+        // ---- Helper: build tags HTML ----
+        function buildTagsHTML(tags) {
+            return tags.map(function(t) { return '<span>' + t + '</span>'; }).join('');
+        }
+
+        // ---- Helper: trigger flash animation ----
+        function flashHero() {
+            if (!heroText) return;
+            heroText.style.opacity = '0.5';
+            heroImg.style.opacity = '0.5';
+            heroImg.style.transform = 'scale(1.02)';
+            setTimeout(function() {
+                heroText.style.opacity = '1';
+                heroImg.style.opacity = '1';
+                heroImg.style.transform = 'scale(1)';
+            }, 180);
+        }
+
+        // ---- Update hero with a project's data ----
+        function updateHero(data) {
+            if (heroBadge)  heroBadge.textContent = data.badge || data.title;
+            if (heroTitle)  heroTitle.textContent = data.title;
+            if (heroTags)   heroTags.innerHTML = buildTagsHTML(data.tags);
+            if (heroDesc)   heroDesc.textContent = data.desc;
+            if (heroCta)    heroCta.href = data.link;
+            if (heroImg)    heroImg.src = data.img;
+            if (heroImg)    heroImg.alt = data.alt || data.title;
+            flashHero();
+        }
+
+        // ---- Restore default featured project hero ----
+        function restoreHero() {
+            updateHero(defaultHero);
+        }
+
+        // ---- Build carousel cards ----
+        var track = document.getElementById('projectTrack');
+        if (!track) return;
+
+        projects.forEach(function(p) {
+            var imgPath = 'assets/technical/' + p.folder + '/' + p.image;
+            var card = document.createElement('a');
+            card.className = 'project-card';
+            card.href = p.link;
+
+            // Store project data on the card element for hover access
+            card._heroData = {
+                badge: p.title,
+                title: p.title,
+                tags: p.tags,
+                desc: p.desc,
+                link: p.link,
+                img: imgPath,
+                screenshots: p.screenshots,
+                alt: p.title + ' preview'
+            };
+
+            var img = document.createElement('img');
+            img.src = imgPath;
+            img.alt = p.title;
+            img.loading = 'lazy';
+            img.onerror = function(){ this.style.display='none'; this.parentNode.style.background='linear-gradient(135deg,#1e1e24,#2d2d3a)'; };
+            card.appendChild(img);
+
+            var gradient = document.createElement('div');
+            gradient.className = 'card-gradient';
+            card.appendChild(gradient);
+
+            var body = document.createElement('div');
+            body.className = 'card-body';
+
+            var title = document.createElement('div');
+            title.className = 'card-title';
+            title.textContent = p.title;
+            body.appendChild(title);
+
+            var tags = document.createElement('div');
+            tags.className = 'card-tags';
+            p.tags.forEach(function(t) {
+                var span = document.createElement('span');
+                span.textContent = t;
+                tags.appendChild(span);
+            });
+            body.appendChild(tags);
+
+            card.appendChild(body);
+
+            // ---- HOVER: update hero to this project ----
+            card.addEventListener('mouseenter', function() {
+                updateHero(this._heroData);
+            });
+            // ---- LEAVE: restore default featured project ----
+            card.addEventListener('mouseleave', function() {
+                restoreHero();
+            });
+
+            track.appendChild(card);
+        });
+
+        // ---- Horizontal scroll logic ----
+        var scrollLeftBtn = document.getElementById('scrollLeft');
+        var scrollRightBtn = document.getElementById('scrollRight');
+        var viewport = document.querySelector('.carousel-viewport');
+        var scrollPos = 0;
+        var scrollStep = 508;
+
+        function updateButtons() {
+            var maxScroll = track.scrollWidth - viewport.clientWidth;
+            if (scrollLeftBtn)  scrollLeftBtn.disabled = scrollPos <= 0;
+            if (scrollRightBtn) scrollRightBtn.disabled = scrollPos >= maxScroll;
+        }
+
+        // Touch swipe
+        makeSwipeable(viewport, track, function(pos) { scrollPos = pos; updateButtons(); });
+
+        if (scrollRightBtn) {
+            scrollRightBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                var maxScroll = track.scrollWidth - viewport.clientWidth;
+                scrollPos = Math.min(scrollPos + scrollStep, maxScroll);
+                track.style.transform = 'translateX(-' + scrollPos + 'px)';
+                updateButtons();
+            });
+        }
+        if (scrollLeftBtn) {
+            scrollLeftBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                scrollPos = Math.max(scrollPos - scrollStep, 0);
+                track.style.transform = 'translateX(-' + scrollPos + 'px)';
+                updateButtons();
+            });
+        }
+
+        window.addEventListener('resize', updateButtons);
+        setTimeout(updateButtons, 100);
+
+        // ---- Keyboard: press Escape to restore hero ----
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') restoreHero();
+        });
+
+    })();
+</script>
+
+<!-- Section 4 - Design Carousel Script -->
+<script>
+(function() {
+    var projects = [
+        {
+            title: 'Collection of Design',
+            tags: ['Photoshop', 'Illustrator'],
+            desc: 'A curated collection applying design principles &mdash; color contrast, typography, grid system, balance, and unity across multiple assets.',
+            image: 'assets/design/Collection of design/Main.png',
+            link: 'potfolio_laptop.html?value=4',
+            fallbackGradient: 'linear-gradient(135deg, #2d1b69, #5b21b6)',
+            fallbackIcon: 'fa-paintbrush'
+        },
+        {
+            title: 'Inflight Eats',
+            tags: ['Adobe XD', 'Photoshop'],
+            desc: 'In-flight meal ordering app concept with navigational categories, meal customization, reviews, and special dietary requests.',
+            image: 'assets/design/Flight meal/Main.png',
+            link: 'portfolio_mobile.html?value=2',
+            fallbackGradient: 'linear-gradient(135deg, #1e3a5f, #2563eb)',
+            fallbackIcon: 'fa-plane'
+        },
+        {
+            title: 'BrightSteps',
+            tags: ['Adobe XD', 'Illustrator'],
+            desc: 'Mobile learning app for children with Down syndrome &mdash; improving cognitive, motor, and social skills through play.',
+            image: 'assets/design/Mobile learning/Main.png',
+            link: 'portfolio_mobile.html?value=3',
+            fallbackGradient: 'linear-gradient(135deg, #14532d, #22c55e)',
+            fallbackIcon: 'fa-graduation-cap'
+        },
+        {
+            title: 'Mobile Portfolio',
+            tags: ['Adobe XD', 'Illustrator'],
+            desc: 'A mobile portfolio prototype showcasing UI/UX principles &mdash; grid systems, color schemes, animations, and typography.',
+            image: 'assets/design/Mobile Portfolio/Main.png',
+            link: 'portfolio_mobile.html?value=4',
+            fallbackGradient: 'linear-gradient(135deg, #5c0a28, #e11d48)',
+            fallbackIcon: 'fa-mobile-screen'
+        },
+        {
+            title: 'Movie Rating App',
+            tags: ['Android Studio', 'Java', 'SQLite'],
+            desc: 'An Android app for recording and managing movie ratings &mdash; users can insert, modify, and delete movie entries with title, genre, year, and rating stored in SQLite.',
+            image: 'assets/design/Movie_Rating/Main.png',
+            link: 'portfolio_mobile.html?value=1',
+            fallbackGradient: 'linear-gradient(135deg, #1e1e2e, #dc2626)',
+            fallbackIcon: 'fa-star'
+        }
+    ];
+
+    var track = document.getElementById('desProjectTrack');
+    if (!track) return;
+
+    var heroTitle = document.getElementById('desHeroTitle');
+    var heroTags = document.getElementById('desHeroTags');
+    var heroDesc = document.getElementById('desHeroDesc');
+    var heroCta = document.getElementById('desHeroCta');
+    var heroBadgeLabel = document.getElementById('desHeroBadgeLabel');
+    var heroImg = document.getElementById('desHeroImg');
+    var heroFallback = document.getElementById('desHeroFallback');
+
+    var defaultHero = {
+        badge: 'E-commerce Website',
+        title: 'E-commerce Website',
+        tags: ['Adobe XD', 'Photoshop', 'UI/UX'],
+        desc: 'A full UI/UX design for an online storefront &mdash; modern aesthetic, cohesive color scheme, and fitness-oriented visuals.',
+        link: 'potfolio_laptop.html?value=3',
+        image: 'assets/design/e-commerce/Main.png',
+        fallbackGradient: 'linear-gradient(135deg, #1e1e24, #2d2d3a)',
+        fallbackIcon: 'fa-paint-brush'
+    };
+
+    function buildTags(tags) {
+        return tags.map(function(t) { return '<span>' + t + '</span>'; }).join('');
+    }
+
+    function updateDesignHero(data) {
+        if (heroBadgeLabel) heroBadgeLabel.textContent = data.badge || data.title;
+        if (heroTitle) heroTitle.textContent = data.title;
+        if (heroTags) heroTags.innerHTML = buildTags(data.tags);
+        if (heroDesc) heroDesc.innerHTML = data.desc;
+        if (heroCta) heroCta.href = data.link;
+        if (heroImg) {
+            heroImg.src = data.image;
+            heroImg.alt = data.title;
+            heroImg.style.display = '';
+        }
+        if (heroFallback) heroFallback.style.display = 'none';
+    }
+
+    function restoreDesignHero() { updateDesignHero(defaultHero); }
+
+    projects.forEach(function(p) {
+        var card = document.createElement('a');
+        card.className = 'des-project-card';
+        card.href = p.link;
+
+        var img = document.createElement('img');
+        img.src = p.image;
+        img.alt = p.title;
+        img.loading = 'lazy';
+        img.onerror = function() {
+            this.style.display = 'none';
+            var fb = document.createElement('div');
+            fb.className = 'des-card-thumb';
+            fb.style.background = p.fallbackGradient;
+            fb.innerHTML = '<i class="fas ' + p.fallbackIcon + '"></i><span>' + p.title + '</span>';
+            this.parentNode.insertBefore(fb, this.nextSibling);
+        };
+        card.appendChild(img);
+
+        var body = document.createElement('div');
+        body.className = 'card-body';
+        var title = document.createElement('div');
+        title.className = 'card-title';
+        title.textContent = p.title;
+        body.appendChild(title);
+        var tags = document.createElement('div');
+        tags.className = 'card-tags';
+        p.tags.forEach(function(t) {
+            var s = document.createElement('span');
+            s.textContent = t;
+            tags.appendChild(s);
+        });
+        body.appendChild(tags);
+        card.appendChild(body);
+
+        card.addEventListener('mouseenter', function() {
+            updateDesignHero({
+                badge: p.title,
+                title: p.title,
+                tags: p.tags,
+                desc: p.desc,
+                link: p.link,
+                image: p.image,
+                fallbackGradient: p.fallbackGradient,
+                fallbackIcon: p.fallbackIcon
+            });
+        });
+        card.addEventListener('mouseleave', restoreDesignHero);
+        track.appendChild(card);
+    });
+
+    var leftBtn = document.getElementById('desScrollLeft');
+    var rightBtn = document.getElementById('desScrollRight');
+    var viewport = document.querySelector('.des-carousel-viewport');
+    var pos = 0, step = 508;
+
+    function updateDesButtons() {
+        var max = track.scrollWidth - viewport.clientWidth;
+        if (leftBtn) leftBtn.disabled = pos <= 0;
+        if (rightBtn) rightBtn.disabled = pos >= max;
+    }
+
+    if (rightBtn) rightBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var max = track.scrollWidth - viewport.clientWidth;
+        pos = Math.min(pos + step, max);
+        track.style.transform = 'translateX(-' + pos + 'px)';
+        updateDesButtons();
+    });
+    if (leftBtn) leftBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        pos = Math.max(pos - step, 0);
+        track.style.transform = 'translateX(-' + pos + 'px)';
+        updateDesButtons();
+    });
+
+    window.addEventListener('resize', updateDesButtons);
+    setTimeout(updateDesButtons, 100);
+})();
+</script>
+
+</body>
+</html>

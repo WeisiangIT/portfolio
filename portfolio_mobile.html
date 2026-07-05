@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Project Details — Wei Siang Portfolio</title>
+
+    <!-- ===== CDN ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+    <style>
+        :root {
+            --bg-primary: #141414;
+            --bg-card: #1a1a1c;
+            --bg-elevated: #222224;
+            --accent: #7c3aed;
+            --text-primary: #f0f0f0;
+            --text-secondary: #a0a0a0;
+            --border: rgba(255,255,255,0.08);
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'Rubik', 'Segoe UI', sans-serif;
+            margin: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Navbar */
+        .detail-nav {
+            background: rgba(20,20,20,0.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .detail-nav .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 10px 24px;
+        }
+        .detail-nav .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        .detail-nav .nav-logo img { height: 36px; }
+        .detail-nav .nav-logo span {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        .back-link:hover { color: #fff; }
+        .back-link i { font-size: 0.75rem; }
+
+        /* Video Hero */
+        .video-hero {
+            background: #0c0c0c;
+            border-bottom: 1px solid var(--border);
+        }
+        .video-hero .video-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0;
+        }
+        .video-hero video {
+            width: 100%;
+            display: block;
+            height: 62vh;
+            min-height: 380px;
+            max-height: 680px;
+            object-fit: contain;
+            background: #0c0c0c;
+        }
+        .video-hero .no-video-msg {
+            height: 62vh;
+            min-height: 380px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1a1a1c, #222224);
+            color: #666;
+            gap: 12px;
+        }
+        .video-hero .no-video-msg i { font-size: 2.5rem; opacity: 0.4; }
+        .video-hero .no-video-msg span { font-size: 0.85rem; }
+
+        /* Details */
+        .detail-main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 24px 60px;
+        }
+        .detail-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-bottom: 28px;
+        }
+        .detail-breadcrumb a { color: var(--text-secondary); text-decoration: none; }
+        .detail-breadcrumb a:hover { color: #fff; }
+        .detail-breadcrumb span { color: #555; }
+
+        .project-title {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+            line-height: 1.2;
+        }
+        .project-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .meta-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.75rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        .meta-badge.category {
+            background: rgba(124,58,237,0.15);
+            color: #a78bfa;
+            border: 1px solid rgba(124,58,237,0.25);
+        }
+        .meta-badge.device {
+            background: rgba(255,255,255,0.06);
+            color: var(--text-secondary);
+            border: 1px solid var(--border);
+        }
+        .meta-badge i { font-size: 0.65rem; }
+
+        .section-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #555;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 32px;
+        }
+        .tech-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--bg-elevated);
+            color: #ccc;
+            font-size: 0.78rem;
+            font-weight: 500;
+            padding: 6px 16px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            transition: all 0.2s;
+        }
+        .tech-pill:hover {
+            border-color: rgba(255,255,255,0.2);
+            color: #fff;
+            background: #2a2a2d;
+        }
+        .tech-pill i { font-size: 0.65rem; color: var(--accent); }
+
+        .description-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 32px 36px;
+            position: relative;
+            overflow: hidden;
+        }
+        .description-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent), #5b21b6);
+        }
+        .description-card .desc-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #555;
+            font-weight: 600;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .description-card .desc-label i { color: var(--accent); }
+        .description-card .desc-text {
+            color: #bbb;
+            font-size: 0.95rem;
+            line-height: 1.75;
+        }
+        .description-card .desc-text p { margin-bottom: 14px; }
+        .description-card .desc-text p:last-child { margin-bottom: 0; }
+
+        .action-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+        .btn-outline-light-custom {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: transparent;
+            color: #ccc;
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .btn-outline-light-custom:hover {
+            border-color: rgba(255,255,255,0.4);
+            color: #fff;
+            background: rgba(255,255,255,0.05);
+        }
+        .btn-primary-custom {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, #7c3aed, #a855f7);
+            color: #fff;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn-primary-custom:hover {
+            background: linear-gradient(135deg, #8b5cf6, #a855f7);
+            color: #fff;
+            transform: scale(1.03);
+            box-shadow: 0 4px 20px rgba(124,58,237,0.4);
+        }
+
+        @media (max-width: 768px) {
+            .video-hero video { height: 35vh; min-height: 220px; }
+            .description-card { padding: 24px 20px; }
+            .detail-main { padding: 24px 16px 40px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="detail-nav">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+            <img src="assets/logo.png" alt="Wei Siang Portfolio">
+            <span>Portfolio</span>
+        </a>
+        <a href="index.html#section3" class="back-link">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </a>
+    </div>
+</nav>
+
+<!-- Video Hero -->
+<section class="video-hero">
+    <div class="video-container">
+        <video autoplay loop muted playsinline id="projectVideo">
+            <source id="videoSource" type="video/mp4">
+        </video>
+        <div class="no-video-msg" id="noVideoMsg" style="display:none;">
+            <i class="fas fa-film"></i>
+            <span>No video preview available</span>
+        </div>
+    </div>
+</section>
+
+<!-- Details -->
+<main class="detail-main">
+    <div class="detail-breadcrumb">
+        <a href="index.html">Home</a> <span>/</span>
+        <a href="index.html#section3">Portfolio</a> <span>/</span>
+        <span id="breadcrumbTitle">Project</span>
+    </div>
+
+    <h1 class="project-title" id="projectTitle">Loading...</h1>
+
+    <div class="project-meta" id="projectMeta">
+        <span class="meta-badge category"><i class="fas fa-code"></i> <span id="metaCategory">Design</span></span>
+        <span class="meta-badge device"><i class="fas fa-mobile-screen"></i> <span id="metaDevice">Mobile</span></span>
+    </div>
+
+    <div class="section-label">Technology Stack</div>
+    <div class="tech-stack" id="projectTechStack"></div>
+
+    <div class="description-card">
+        <div class="desc-label"><i class="fas fa-align-left"></i> About This Project</div>
+        <div class="desc-text" id="projectDescription"></div>
+    </div>
+
+    <div class="action-row">
+        <a href="index.html#section3" class="btn-outline-light-custom"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+        <a href="index.html#contact" class="btn-primary-custom"><i class="fas fa-envelope"></i> Get in Touch</a>
+    </div>
+</main>
+
+<script src="global variables.js"></script>
+<script>
+(function() {
+    var urlParams = new URLSearchParams(window.location.search);
+    var value = parseInt(urlParams.get('value'), 10);
+    var project = phoneList[value];
+    if (!project) {
+        document.getElementById('projectTitle').textContent = 'Project Not Found';
+        return;
+    }
+
+    function capitalize(s) {
+        return s.replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+    }
+
+    function parseSkills(raw) {
+        if (!raw) return [];
+        return raw.split(',').map(function(s) { return s.trim(); }).filter(Boolean).map(capitalize);
+    }
+
+    function formatDescription(raw) {
+        if (!raw) return '<p>No description available.</p>';
+        var lines = raw.split('\n').filter(function(l) { return l.trim(); });
+        if (lines.length === 0) return '<p>' + raw + '</p>';
+        return lines.map(function(l) { return '<p>' + l.trim() + '</p>'; }).join('');
+    }
+
+    // Title & breadcrumb
+    document.getElementById('projectTitle').textContent = project.title;
+    document.getElementById('breadcrumbTitle').textContent = project.title;
+
+    // Meta
+    if (project.category) document.getElementById('metaCategory').textContent = capitalize(project.category);
+    if (project.device) document.getElementById('metaDevice').textContent = capitalize(project.device);
+
+    // Tech stack
+    var stackDiv = document.getElementById('projectTechStack');
+    var skills = parseSkills(project.skills);
+    skills.forEach(function(skill) {
+        var pill = document.createElement('span');
+        pill.className = 'tech-pill';
+        pill.innerHTML = '<i class="fas fa-circle"></i> ' + skill;
+        stackDiv.appendChild(pill);
+    });
+
+    // Description
+    document.getElementById('projectDescription').innerHTML = formatDescription(project.description);
+
+    // Video
+    var videoEl = document.getElementById('projectVideo');
+    var sourceEl = document.getElementById('videoSource');
+    var noMsg = document.getElementById('noVideoMsg');
+    if (project.video) {
+        sourceEl.src = project.video;
+        videoEl.load();
+        videoEl.style.display = '';
+        noMsg.style.display = 'none';
+    } else {
+        videoEl.style.display = 'none';
+        noMsg.style.display = 'flex';
+    }
+})();
+</script>
+</script>
+
+<!-- Scroll-down hint — auto-hides after 5s -->
+<div class="scroll-hint" id="scrollHint">
+    <span class="scroll-hint-text">Scroll for more</span>
+    <div class="scroll-hint-chevron">
+        <i class="fas fa-chevron-down"></i>
+        <i class="fas fa-chevron-down"></i>
+        <i class="fas fa-chevron-down"></i>
+    </div>
+</div>
+
+<style>
+.scroll-hint {
+    position: fixed;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    z-index: 1000;
+    pointer-events: none;
+    opacity: 1;
+    transition: opacity 0.6s ease;
+}
+.scroll-hint.fade-out { opacity: 0; }
+.scroll-hint-text {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.35);
+    font-weight: 500;
+}
+.scroll-hint-chevron { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.scroll-hint-chevron i {
+    font-size: 0.6rem;
+    color: rgba(255,255,255,0.3);
+    animation: scrollBounce 1.8s ease infinite;
+}
+.scroll-hint-chevron i:nth-child(2) { animation-delay: 0.3s; }
+.scroll-hint-chevron i:nth-child(3) { animation-delay: 0.6s; }
+@keyframes scrollBounce {
+    0%, 100% { transform: translateY(0); opacity: 0.3; }
+    50% { transform: translateY(6px); opacity: 1; }
+}
+</style>
+
+<script>
+(function(){
+    var h = document.getElementById('scrollHint');
+    if (!h) return;
+    setTimeout(function(){ h.classList.add('fade-out'); setTimeout(function(){ if(h.parentNode) h.parentNode.removeChild(h); }, 700); }, 5000);
+    var hide = function(){ if(h && h.parentNode){ h.classList.add('fade-out'); setTimeout(function(){ if(h.parentNode) h.parentNode.removeChild(h); }, 700); } };
+    window.addEventListener('scroll', hide, { once: true });
+    document.addEventListener('click', hide, { once: true });
+    document.addEventListener('touchstart', hide, { once: true });
+})();
+</script>
+
+</body>
+</html>
