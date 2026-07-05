@@ -1,14 +1,7 @@
-<<<<<<< HEAD
+# Welcome to my Portfolio page <br>
 
-<p align="center">
-  <img src="assets/logo.png" alt="Logo" width="100"/>
-</p>
+# Website link: https://weisiangit.github.io/portofolio/ <br>
 
-<h1 align="center">Wei Siang — Portfolio</h1>
-
-<p align="center">
-  <strong>Digital Design & Development Student · Republic Polytechnic</strong>
-</p>
 
 <p align="center">
   <a href="#about">About</a> •
@@ -148,9 +141,7 @@ portf2/
   <sub>Built with HTML, CSS, JavaScript & a lot of ☕</sub>
 </p>
 =======
-# Welcome to my Portfolio page <br>
 
-# Website link: https://weisiangit.github.io/portofolio/ <br>
 
 <img width="1915" height="768" alt="image" src="https://github.com/user-attachments/assets/f89564d5-9ba7-445b-9b3a-4bd82621267d" />
 
